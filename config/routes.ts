@@ -1,4 +1,7 @@
-﻿export default [
+﻿import component from "@/locales/en-US/component";
+import path from "path";
+
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -37,10 +40,16 @@
 		icon: 'ArrowsAltOutlined',
 	},
 	{
-		path: '/todo-list',
+		path: '/todo-list', 
 		name: 'TodoList',
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
+	},
+	{
+		path: '/quanlysanpham',
+		name: 'QuanLySanPham',
+		icon: 'shopping',
+		component: './QuanLySanPham',
 	},
 
 	// DANH MUC HE THONG
