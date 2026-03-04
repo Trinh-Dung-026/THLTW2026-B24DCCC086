@@ -1,11 +1,10 @@
 import React, { useState, useEffect } from 'react';
-import { Tabs, Card, message, Button, Form } from 'antd';
+import { Tabs, Card, message, Button } from 'antd';
 import { initialProducts, initialOrders, ProductItem, OrderItem } from '../../models/dataProduct';
 import Dashboard from './Dashboard';
 import ProductTab from './ProductTab';
 import OrderTab from './OrderTab';
 import OrderForm from './OrderForm';
-import ProductForm from './ProductForm';
 
 const ProductManagementMain: React.FC = () => {
   const [products, setProducts] = useState<ProductItem[]>([]);

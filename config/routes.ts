@@ -1,5 +1,5 @@
-﻿import component from "@/locales/en-US/component";
-import path from "path";
+﻿// import component from "@/locales/en-US/component";
+// import path from "path";
 
 export default [
 	{
@@ -50,6 +50,18 @@ export default [
 		name: 'QuanLySanPham',
 		icon: 'shopping',
 		component: './QuanLySanPham',
+	},
+	{
+		path: '/bai1',
+		name: 'Bai1',
+		icon: 'RobotOutlined',
+		component: './Bai1',
+	},
+	{
+		path: '/bai2',
+		name: 'Bai2',
+		icon: 'CalendarOutlined',
+		component: './Bai2',
 	},
 
 	// DANH MUC HE THONG
