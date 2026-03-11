@@ -1,6 +1,9 @@
 ﻿// import component from "@/locales/en-US/component";
 // import path from "path";
 
+// import component from "@/locales/en-US/component";
+// import Icon from "@ant-design/icons";
+
 export default [
 	{
 		path: '/user',
@@ -62,6 +65,18 @@ export default [
 		name: 'Bai2',
 		icon: 'CalendarOutlined',
 		component: './Bai2',
+	},
+	{
+		path: 'oantuti',
+		name: ' Game Oan Tu Ti',
+		icon: 'RedditOutlined',
+		component: './OanTuTi',
+	},
+	{
+		path: 'nganhangcauhoi',
+		name: ' Ngan Hang Cau Hoi',
+		icon: 'BankOutlined',
+		component: './NganHangCauHoi',
 	},
 
 	// DANH MUC HE THONG
