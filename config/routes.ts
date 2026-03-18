@@ -1,6 +1,9 @@
 ﻿// import component from "@/locales/en-US/component";
 // import path from "path";
 
+import component from "@/locales/en-US/component";
+import path from "path";
+
 // import component from "@/locales/en-US/component";
 // import Icon from "@ant-design/icons";
 
@@ -26,43 +29,43 @@ export default [
 	// DEFAULT MENU
 	{
 		path: '/dashboard',
-		name: 'Dashboard',
+		name: ' Dashboard',
 		component: './TrangChu',
 		icon: 'HomeOutlined',
 	},
 	{
 		path: '/gioi-thieu',
-		name: 'About',
+		name: ' About',
 		component: './TienIch/GioiThieu',
 		hideInMenu: true,
 	},
 	{
 		path: '/random-user',
-		name: 'RandomUser',
+		name: ' RandomUser',
 		component: './RandomUser',
 		icon: 'ArrowsAltOutlined',
 	},
 	{
 		path: '/todo-list', 
-		name: 'TodoList',
+		name: ' TodoList',
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
 	{
 		path: '/quanlysanpham',
-		name: 'QuanLySanPham',
+		name: ' QuanLySanPham',
 		icon: 'shopping',
 		component: './QuanLySanPham',
 	},
 	{
 		path: '/bai1',
-		name: 'Bai1',
+		name: ' Bai1',
 		icon: 'RobotOutlined',
 		component: './Bai1',
 	},
 	{
 		path: '/bai2',
-		name: 'Bai2',
+		name: ' Bai2',
 		icon: 'CalendarOutlined',
 		component: './Bai2',
 	},
@@ -77,6 +80,12 @@ export default [
 		name: ' Ngan Hang Cau Hoi',
 		icon: 'BankOutlined',
 		component: './NganHangCauHoi',
+	},
+	{
+		path: 'spa',
+		name: ' Quan Ly Lich Hen',
+		icon: 'ShopOutlined',
+		component: './QuanLyLichHen'
 	},
 
 	// DANH MUC HE THONG
