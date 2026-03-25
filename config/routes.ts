@@ -87,6 +87,12 @@ export default [
 		icon: 'ShopOutlined',
 		component: './QuanLyLichHen'
 	},
+	{
+		path: 'quanlyvanbang',
+		name: ' Quan Ly Van Bang',
+		icon: 'SolutionOutlined',
+		component: './QuanLyVanBang'
+	},
 
 	// DANH MUC HE THONG
 	// {
