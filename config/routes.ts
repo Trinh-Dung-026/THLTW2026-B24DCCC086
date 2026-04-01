@@ -93,6 +93,12 @@ export default [
 		icon: 'SolutionOutlined',
 		component: './QuanLyVanBang'
 	},
+	{
+		path: 'quanlyclb',
+		name: ' Quan Ly CLB',
+		icon: 'ContactsOutlined',
+		component: './QuanLyCLB'
+	},
 
 	// DANH MUC HE THONG
 	// {
