@@ -99,6 +99,12 @@ export default [
 		icon: 'ContactsOutlined',
 		component: './QuanLyCLB'
 	},
+	{
+		path: 'kehoachdulich',
+		name: ' Ke Hoach Du Lich',
+		icon: 'CalendarOutlined',
+		component: './KeHoachDuLich'
+	},
 
 	// DANH MUC HE THONG
 	// {
