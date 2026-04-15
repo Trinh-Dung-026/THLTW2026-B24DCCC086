@@ -105,6 +105,12 @@ export default [
 		icon: 'CalendarOutlined',
 		component: './KeHoachDuLich'
 	},
+	{
+		path: 'quanlyphonghoc',
+		name: ' Quan Ly Phong Hoc',
+		icon: 'HddOutlined',
+		component: './QuanLyPhongHoc',
+	},
 
 	// DANH MUC HE THONG
 	// {
