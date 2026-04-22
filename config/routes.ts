@@ -111,6 +111,12 @@ export default [
 		icon: 'HddOutlined',
 		component: './QuanLyPhongHoc',
 	},
+	{
+        path: '/quanlyblog',
+        name: ' Quan Ly Blog',
+        icon: 'ReadOutlined',
+        component: './BlogApp', // File này chứa {props.children}
+    },
 
 	// DANH MUC HE THONG
 	// {
