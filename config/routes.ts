@@ -115,9 +115,14 @@ export default [
         path: '/quanlyblog',
         name: ' Quan Ly Blog',
         icon: 'ReadOutlined',
-        component: './BlogApp', // File này chứa {props.children}
+        component: './BlogApp', 
     },
-
+	{
+		path: '/fitness-app',
+		name: ' Fitness App',
+		icon: 'HeartOutlined',
+		component: './FitnessApp',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
