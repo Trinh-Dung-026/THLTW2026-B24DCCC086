@@ -123,6 +123,12 @@ export default [
 		icon: 'HeartOutlined',
 		component: './FitnessApp',
 	},
+	{
+		path: '/task-app',
+		name: ' Task App',
+		icon: 'FundOutlined',
+		component: './TaskApp'
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
